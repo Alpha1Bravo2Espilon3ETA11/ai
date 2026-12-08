@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1010" viewBox="0 0 1800 1010">
+  <rect width="1800" height="1010" fill="#f7f3ed"/>
+  <text x="36" y="52" fill="#243b53" font-family="Arial, sans-serif" font-size="30" font-weight="700">Annotated Text · Page 2 of 2</text>
+  <text x="36" y="84" fill="#52606d" font-family="Arial, sans-serif" font-size="18">Stephen Graham Jones · October 15, 2021</text>
+  <rect x="28" y="112" width="1280" height="720" rx="8" fill="#fff" stroke="#c7d0d9" stroke-width="2"/>
+  <image href="../Text1.jpg" x="28" y="112" width="1280" height="720" preserveAspectRatio="xMidYMid meet"/>
+  <rect x="1332" y="112" width="432" height="720" rx="12" fill="#fff" stroke="#d9e2ec" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" fill="#243b53">
+    <text x="1360" y="160" font-size="23" font-weight="700" fill="#a34b21">Central claim</text>
+    <text x="1360" y="197" font-size="18">
+      <tspan x="1360" dy="0">Horror can make people think and</tspan>
+      <tspan x="1360" dy="26">talk about fears and injustices, then</tspan>
+      <tspan x="1360" dy="26">offer perspective and hope through</tspan>
+      <tspan x="1360" dy="26">stories of endurance.</tspan>
+    </text>
+    <line x1="1360" y1="306" x2="1736" y2="306" stroke="#d9e2ec" stroke-width="2"/>
+    <text x="1360" y="348" font-size="23" font-weight="700" fill="#a34b21">Purpose + evidence</text>
+    <text x="1360" y="385" font-size="18">
+      <tspan x="1360" dy="0">He legitimizes horror as art that</tspan>
+      <tspan x="1360" dy="26">can confront what people ignore.</tspan>
+      <tspan x="1360" dy="30">“Horror can shine a light on things</tspan>
+      <tspan x="1360" dy="26">we’d rather ignore.”</tspan>
+    </text>
+    <line x1="1360" y1="508" x2="1736" y2="508" stroke="#d9e2ec" stroke-width="2"/>
+    <text x="1360" y="550" font-size="23" font-weight="700" fill="#a34b21">Social critique</text>
+    <text x="1360" y="587" font-size="18">
+      <tspan x="1360" dy="0">His example of Get Out links horror</tspan>
+      <tspan x="1360" dy="26">to seeing racism beneath seemingly</tspan>
+      <tspan x="1360" dy="26">liberal appearances.</tspan>
+    </text>
+    <line x1="1360" y1="690" x2="1736" y2="690" stroke="#d9e2ec" stroke-width="2"/>
+    <text x="1360" y="732" font-size="23" font-weight="700" fill="#a34b21">Encouragement</text>
+    <text x="1360" y="769" font-size="18">
+      <tspan x="1360" dy="0">The closing question—“so can we,</tspan>
+      <tspan x="1360" dy="26">right?”—connects her endurance to ours.</tspan>
+    </text>
+  </g>
+</svg>

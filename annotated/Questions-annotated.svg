@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1540" viewBox="0 0 1200 1540">
+  <rect width="1200" height="1540" fill="#f7f3ed"/>
+  <rect x="0" y="0" width="1200" height="160" fill="#243b53"/>
+  <text x="64" y="68" fill="#fff" font-family="Arial, sans-serif" font-size="35" font-weight="700">Rhetorical Reading: Horror</text>
+  <text x="64" y="112" fill="#d9e2ec" font-family="Arial, sans-serif" font-size="22">Stephen Graham Jones · “You’re Anxious. You’re Afraid. And I Have Just the Solution.”</text>
+  <text x="64" y="143" fill="#d9e2ec" font-family="Arial, sans-serif" font-size="18">October 15, 2021 · Revised questions with annotations</text>
+
+  <g font-family="Arial, sans-serif" fill="#243b53">
+    <rect x="48" y="190" width="1104" height="205" rx="14" fill="#fff" stroke="#d9e2ec" stroke-width="2"/>
+    <text x="76" y="234" font-size="24" font-weight="700">1. Central Claim</text>
+    <text x="76" y="269" font-size="19">Paraphrase the essay’s central claim: What is the main argumentative point Jones wants his audience</text>
+    <text x="76" y="296" font-size="19">to accept about horror stories and films?</text>
+    <text x="76" y="339" font-size="19" font-weight="700" fill="#a34b21">Annotation</text>
+    <text x="190" y="339" font-size="19">Horror is more than a way to scare people: it can expose real fears and injustices, help audiences</text>
+    <text x="190" y="367" font-size="19">think and talk about them, and offer perspective and hope through stories of endurance.</text>
+
+    <rect x="48" y="414" width="1104" height="204" rx="14" fill="#fff" stroke="#d9e2ec" stroke-width="2"/>
+    <text x="76" y="458" font-size="24" font-weight="700">2A. Audience Assumption</text>
+    <text x="76" y="493" font-size="19">What does Jones assume his audience already knows, believes, thinks, or feels about the subject?</text>
+    <text x="76" y="536" font-size="19" font-weight="700" fill="#a34b21">Annotation</text>
+    <text x="190" y="536" font-size="19">He assumes readers recognize fear and anxiety in everyday life and know horror’s familiar scares;</text>
+    <text x="190" y="564" font-size="19">he invites them to see that the genre can do more than provide a jolt or escape.</text>
+
+    <rect x="48" y="637" width="1104" height="190" rx="14" fill="#fff" stroke="#d9e2ec" stroke-width="2"/>
+    <text x="76" y="681" font-size="24" font-weight="700">2B. Evidence of the Assumption</text>
+    <text x="76" y="716" font-size="19">Include evidence from the text that demonstrates Jones’s assumptions about his audience.</text>
+    <text x="76" y="759" font-size="19" font-weight="700" fill="#a34b21">Annotation</text>
+    <text x="190" y="759" font-size="19">He invokes recognizable genre conventions—“jump scares” and haunted houses—</text>
+    <text x="190" y="787" font-size="19">then says horror can get people thinking and talking (p. 2).</text>
+
+    <rect x="48" y="846" width="1104" height="234" rx="14" fill="#fff" stroke="#d9e2ec" stroke-width="2"/>
+    <text x="76" y="890" font-size="24" font-weight="700">3A. Purpose</text>
+    <text x="76" y="925" font-size="19">How is Jones trying to affect the audience’s understanding or feelings? Use a rhetorically accurate verb.</text>
+    <text x="76" y="968" font-size="19" font-weight="700" fill="#a34b21">Annotation</text>
+    <text x="190" y="968" font-size="19">Jones legitimizes horror as meaningful art, challenges readers to face problems they might ignore,</text>
+    <text x="190" y="996" font-size="19">and encourages them by connecting a heroine’s persistence with the audience’s own resilience.</text>
+    <text x="76" y="1044" font-size="16" fill="#52606d">Rhetorical verbs: legitimizes · challenges · encourages</text>
+
+    <rect x="48" y="1099" width="1104" height="246" rx="14" fill="#fff" stroke="#d9e2ec" stroke-width="2"/>
+    <text x="76" y="1143" font-size="24" font-weight="700">3B. Evidence of Purpose</text>
+    <text x="76" y="1178" font-size="19">Include evidence from the text that demonstrates Jones’s purpose.</text>
+    <text x="76" y="1221" font-size="19" font-weight="700" fill="#a34b21">Annotation</text>
+    <text x="190" y="1221" font-size="19">He explains that horror can “shine a light on things we’d rather ignore,” and points to Get Out</text>
+    <text x="190" y="1249" font-size="19">as a story that makes audiences see racism beneath liberal facades. At the end, he asks whether,</text>
+    <text x="190" y="1277" font-size="19">if the heroine can struggle on against the odds, “so can we, right?” (p. 2).</text>
+    <text x="76" y="1319" font-size="16" fill="#52606d">The examples connect horror’s social critique with its hopeful, motivating effect.</text>
+  </g>
+  <text x="64" y="1484" fill="#52606d" font-family="Arial, sans-serif" font-size="16">Annotations are paraphrases except for short quoted phrases; page references point to the supplied article photos.</text>
+</svg>
